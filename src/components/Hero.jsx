@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { useLanguage } from "../context/LanguageContext";
 import FlowButton from "./FlowButton";
 import HalftoneFlowHero from "./HalftoneFlowHero";
+import RotatingWord from "./RotatingWord";
 
 export default function Hero() {
   const textRef = useRef(null);
@@ -26,14 +27,12 @@ export default function Hero() {
 
       <div className="hero-inner">
         <div className="hero-text" ref={textRef}>
-          <div className="role-badge">
-            <span className="badge-dot" />
-            {t.hero.badge}
-          </div>
-
-          <h1>
-            {t.hero.titleLine}{" "}
-            <span className="highlight">{t.hero.titleHighlight}</span>
+          <h1 aria-label={`${t.hero.greeting} ${t.hero.build} ${t.hero.words.join(" ")}`}>
+            <span className="hero-line" aria-hidden="true">{t.hero.greeting}</span>
+            <span className="hero-line dim" aria-hidden="true">{t.hero.build}</span>
+            <span className="hero-line" aria-hidden="true">
+              <RotatingWord words={t.hero.words} />
+            </span>
           </h1>
 
           <p className="hero-desc">{t.hero.desc}</p>
