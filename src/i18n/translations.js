@@ -197,7 +197,7 @@ const translations = {
     },
     footer: {
       ready: "Let's build something.",
-      sub: "Have an opening, a project or an idea? Send me an email.",
+      sub: "From back-end to deploy, I'm just an email away.",
       copy: "Copy",
       copied: "Copied",
       navigate: "Explore",
@@ -411,7 +411,7 @@ const translations = {
     },
     footer: {
       ready: "Vamos construir algo?",
-      sub: "Tem uma vaga, um projeto ou uma ideia? Me manda um e-mail.",
+      sub: "Do back-end ao deploy, é só me chamar por e-mail.",
       copy: "Copiar",
       copied: "Copiado",
       navigate: "Navegar",
