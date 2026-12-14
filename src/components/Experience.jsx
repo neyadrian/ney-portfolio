@@ -1,5 +1,6 @@
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Award, Briefcase, GraduationCap } from "lucide-react";
+import { ArrowUpRight, Award, Briefcase, ChevronDown, GraduationCap } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/ney-adrian-casimiro-oliveira-567b902bb/";
@@ -8,6 +9,8 @@ const LINKEDIN_URL = "https://www.linkedin.com/in/ney-adrian-casimiro-oliveira-5
 const CREDENTIALS = {
   java: "https://www.udemy.com/certificate/UC-84cb587a-64c3-44ae-8712-e0df8125a400/",
 };
+
+const CERTS_PREVIEW = 6;
 
 const reveal = {
   initial: { opacity: 0, y: 24 },
@@ -39,7 +42,9 @@ function Certificate({ cert }) {
 
 export default function Experience() {
   const { t } = useLanguage();
+  const [showAll, setShowAll] = useState(false);
   const e = t.experience;
+  const certs = showAll ? e.certs : e.certs.slice(0, CERTS_PREVIEW);
 
   return (
     <section className="experience-section" id="experience">
@@ -83,14 +88,24 @@ export default function Experience() {
         <div className="certs-head">
           <h3>{e.certsTitle}</h3>
           <a href={`${LINKEDIN_URL}details/certifications/`} target="_blank" rel="noreferrer">
-            {e.certsAll} <ArrowUpRight size={14} aria-hidden="true" />
+            {e.certsLinkedin} <ArrowUpRight size={14} aria-hidden="true" />
           </a>
         </div>
-        <motion.div className="certs-grid" {...reveal}>
-          {e.certs.map((cert) => (
+        <motion.div className="certs-grid" id="certs-grid" {...reveal}>
+          {certs.map((cert) => (
             <Certificate key={cert.key} cert={cert} />
           ))}
         </motion.div>
+        <button
+          type="button"
+          className="certs-toggle"
+          aria-expanded={showAll}
+          aria-controls="certs-grid"
+          onClick={() => setShowAll((v) => !v)}
+        >
+          {showAll ? e.certsLess : `${e.certsMore} (${e.certs.length})`}
+          <ChevronDown size={16} aria-hidden="true" />
+        </button>
       </div>
     </section>
   );
