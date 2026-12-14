@@ -12,7 +12,7 @@ const contacts = [
     href: "https://www.linkedin.com/in/ney-adrian-casimiro-oliveira-567b902bb/",
   },
   { label: "GitHub", handle: "@neyadrian", href: "https://github.com/neyadrian" },
-  { label: "Commit Card", handle: "commitcard.com.br", href: "https://commitcard.com.br" },
+  { label: "Instagram", handle: "@neyadrian_", href: "https://www.instagram.com/neyadrian_/" },
 ];
 
 export default function Footer() {
