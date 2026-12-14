@@ -105,7 +105,7 @@ const translations = {
           type: "work",
           role: "Graphic Designer",
           org: "Matrix Corporate · Internship",
-          date: "Sep — Dec 2024",
+          date: "Aug — Dec 2024",
           tags: ["Graphic design", "Teamwork"],
         },
         {
@@ -304,7 +304,7 @@ const translations = {
           type: "work",
           role: "Designer Gráfico",
           org: "Matrix Corporate · Estágio",
-          date: "set — dez 2024",
+          date: "ago — dez 2024",
           tags: ["Design gráfico", "Trabalho em equipe"],
         },
         {
