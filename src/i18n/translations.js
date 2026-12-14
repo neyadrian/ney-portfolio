@@ -182,7 +182,7 @@ const translations = {
     },
     footer: {
       ready: "Ready to begin?",
-      sub: "Have an opening, a project or an idea? Message me on WhatsApp.",
+      sub: "Have an opening, a project or an idea? Send me an email.",
       copy: "Copy",
       copied: "Copied",
       navigate: "Explore",
@@ -381,7 +381,7 @@ const translations = {
     },
     footer: {
       ready: "Pronto para começar?",
-      sub: "Tem uma vaga, um projeto ou uma ideia? Me chama no WhatsApp.",
+      sub: "Tem uma vaga, um projeto ou uma ideia? Me manda um e-mail.",
       copy: "Copiar",
       copied: "Copiado",
       navigate: "Navegar",
