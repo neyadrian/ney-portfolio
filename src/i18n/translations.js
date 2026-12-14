@@ -156,6 +156,10 @@ const translations = {
           title: "Commit Card",
           desc: "Turns a GitHub profile into a shareable portfolio and PDF resume. GitHub OAuth login, featured projects, certificates and awards, and one-click resume export — built solo, live in production at commitcard.com.br.",
         },
+        consolen2: {
+          title: "Console N2",
+          desc: "Web panel that operates the network services of a Debian server: Apache, FTP, e-mail, SSH, DNS and DHCP. Includes an internal certificate authority, on-demand virtual desktops, role-based access and a full audit trail.",
+        },
         banco: {
           title: "Banking System",
           desc: "Desktop banking simulator in Java: deposits, withdrawals, PIX transfers, detailed statements and loan simulation. Built with MVC architecture and SOLID principles (SRP, OCP, LSP).",
@@ -357,6 +361,10 @@ const translations = {
         commitcard: {
           title: "Commit Card",
           desc: "Transforma o perfil do GitHub em um portfólio compartilhável e currículo em PDF. Login via OAuth do GitHub, projetos em destaque, certificados e prêmios, e exportação de currículo com um clique — construído sozinho, no ar em produção em commitcard.com.br.",
+        },
+        consolen2: {
+          title: "Console N2",
+          desc: "Painel web que opera os serviços de rede de um servidor Debian: Apache, FTP, e-mail, SSH, DNS e DHCP. Inclui autoridade certificadora interna, desktops virtuais sob demanda, perfis de acesso e auditoria completa.",
         },
         banco: {
           title: "Sistema Bancário",

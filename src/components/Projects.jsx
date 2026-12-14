@@ -11,6 +11,12 @@ const projectMeta = [
     featured: true,
   },
   {
+    key: "consolen2",
+    tags: ["Java", "Spring Boot", "Linux", "DNS/DHCP", "OpenSSL"],
+    link: "https://github.com/neyadrian/console-n2",
+    featured: true,
+  },
+  {
     key: "banco",
     tags: ["Java", "Swing", "MySQL", "MVC"],
     link: "https://github.com/neyadrian/projeto-banc-rio",
@@ -108,7 +114,7 @@ export default function Projects() {
           </div>
           
           <FlowButton
-            text={t.projects.visitSite}
+            text={featured.link.includes("github.com") ? t.projects.viewGithub : t.projects.visitSite}
             href={featured.link}
             target="_blank"
             rel="noreferrer"
