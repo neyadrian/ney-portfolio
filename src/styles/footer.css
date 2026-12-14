@@ -55,7 +55,7 @@
   text-wrap: balance;
 }
 
-.footer-phone {
+.footer-email {
   display: flex;
   align-items: center;
   gap: 18px;
@@ -69,17 +69,14 @@
   box-shadow: 0 24px 60px -28px var(--accent-glow);
 }
 
-.footer-phone a {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+.footer-email a {
   color: var(--text);
-  font-size: clamp(0.9rem, 4vw, 1.1rem);
+  font-size: clamp(0.7rem, 3.8vw, 1.1rem);
   font-weight: 500;
   white-space: nowrap;
 }
 
-.footer-phone button {
+.footer-email button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -96,7 +93,7 @@
   cursor: pointer;
   transition: background 0.25s;
 }
-.footer-phone button:hover { background: #fff; }
+.footer-email button:hover { background: #fff; }
 
 .footer-columns {
   display: grid;
@@ -172,13 +169,15 @@
 
 @media (max-width: 600px) {
   .site-footer { padding-top: 96px; }
-  .footer-phone { gap: 12px; padding-left: 16px; }
-  .footer-phone button { min-width: 96px; padding: 11px 14px; }
+  .footer-email { gap: 12px; padding-left: 16px; }
+  /* Icon-only button, so the address fits on one line */
+  .footer-email button { min-width: 0; width: 42px; height: 42px; padding: 0; flex-shrink: 0; }
+  .footer-email button span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
   .footer-contacts a { grid-template-columns: 104px 1fr auto; font-size: 0.86rem; }
-}
-
-@media (max-width: 360px) {
-  .footer-phone { gap: 8px; padding: 5px 5px 5px 12px; }
-  .footer-phone a { gap: 6px; font-size: 0.82rem; }
-  .footer-phone button { min-width: 88px; padding: 10px; font-size: 0.78rem; }
 }

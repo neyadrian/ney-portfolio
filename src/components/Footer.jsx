@@ -3,8 +3,7 @@ import { ArrowUp, ArrowUpRight, Check, Copy, FileText } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { RESUMES } from "../lib/resumes";
 
-const PHONE = "+55 88 99331-8560";
-const WHATSAPP_URL = "https://wa.me/5588993318560";
+const EMAIL = "neyadriancoliveira@gmail.com";
 
 const contacts = [
   {
@@ -24,11 +23,11 @@ export default function Footer() {
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
 
-  const copyPhone = async () => {
+  const copyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(PHONE);
+      await navigator.clipboard.writeText(EMAIL);
     } catch {
-      return; // the number stays visible and selectable
+      return; // the address stays visible and selectable
     }
     setCopied(true);
     window.clearTimeout(timer.current);
@@ -45,14 +44,11 @@ export default function Footer() {
         <h2 className="footer-heading">{f.ready}</h2>
         <p className="footer-sub">{f.sub}</p>
 
-        <div className="footer-phone">
-          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" aria-label={`WhatsApp ${PHONE}`}>
-            <i className="ri-whatsapp-line" aria-hidden="true" />
-            {PHONE}
-          </a>
-          <button type="button" onClick={copyPhone} aria-live="polite">
+        <div className="footer-email">
+          <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+          <button type="button" onClick={copyEmail} aria-live="polite">
             {copied ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
-            {copied ? f.copied : f.copy}
+            <span>{copied ? f.copied : f.copy}</span>
           </button>
         </div>
       </div>

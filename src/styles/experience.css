@@ -175,6 +175,27 @@ a.cert-card:hover { border-color: var(--accent); }
 }
 .cert-arrow { flex-shrink: 0; color: var(--muted); }
 
+.certs-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin: 24px auto 0;
+  padding: 10px 22px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+.certs-toggle:hover { border-color: var(--accent); }
+.certs-toggle svg { transition: transform 0.3s; }
+.certs-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+
 @media (max-width: 700px) {
   .certs-grid { grid-template-columns: 1fr; }
   .timeline-item { padding-left: 48px; }
