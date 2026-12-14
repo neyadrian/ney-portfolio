@@ -122,13 +122,18 @@
 .footer-contacts svg { color: var(--muted); }
 .footer-handle { color: var(--muted); }
 
-.footer-nav p {
+.footer-aside { display: grid; gap: 28px; align-content: start; }
+
+.footer-links p {
   margin-bottom: 16px;
   font-size: 0.92rem;
   font-weight: 500;
 }
-.footer-nav div { display: flex; flex-wrap: wrap; gap: 8px; }
-.footer-nav a {
+.footer-links div { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   padding: 8px 16px;
   border: 1px solid var(--border);
   border-radius: 999px;
@@ -137,7 +142,7 @@
   font-size: 0.82rem;
   transition: border-color 0.25s;
 }
-.footer-nav a:hover { border-color: var(--accent); }
+.footer-links a:hover { border-color: var(--accent); }
 
 .footer-bottom {
   display: flex;

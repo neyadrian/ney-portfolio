@@ -3,10 +3,11 @@ import { useLanguage } from "../context/LanguageContext";
 import FlowButton from "./FlowButton";
 import HalftoneFlowHero from "./HalftoneFlowHero";
 import RotatingWord from "./RotatingWord";
+import { RESUMES } from "../lib/resumes";
 
 export default function Hero() {
   const textRef = useRef(null);
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   useEffect(() => {
     const el = textRef.current;
@@ -47,6 +48,12 @@ export default function Hero() {
             <FlowButton
               text={t.hero.ctaWhatsapp}
               href="https://wa.me/5588993318560"
+              target="_blank"
+              rel="noreferrer"
+            />
+            <FlowButton
+              text={t.hero.ctaResume}
+              href={RESUMES[lang]}
               target="_blank"
               rel="noreferrer"
             />

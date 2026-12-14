@@ -14,7 +14,7 @@ const translations = {
       desc: "Back-end developer working with Java and Spring Boot. Software Engineering student at IFCE.",
       ctaLinkedin: "LinkedIn",
       ctaWhatsapp: "WhatsApp",
-      scroll: "SCROLL",
+      ctaResume: "Resume",
     },
     about: {
       label: "About me",
@@ -44,31 +44,21 @@ const translations = {
       label: "Technologies",
       title: "What I",
       titleDim: "work with",
-      items: {
-        java: {
-          title: "Java",
-          desc: "Object-oriented language I use to build solid, scalable back-end systems.",
-        },
-        spring: {
-          title: "Spring Boot",
-          desc: "Framework I use to ship REST APIs, security and production-ready services.",
-        },
-        mysql: {
-          title: "MySQL",
-          desc: "Relational database I use for structured data and transactional workloads.",
-        },
-        postgres: {
-          title: "PostgreSQL",
-          desc: "Advanced SQL database I use when I need reliability and richer queries.",
-        },
-        docker: {
-          title: "Docker",
-          desc: "I containerize apps so they run the same way locally and in production.",
-        },
-        nodejs: {
-          title: "Node.js",
-          desc: "I use Node.js for APIs, tooling and JavaScript services around the Java stack.",
-        },
+      groups: {
+        languages: "Languages",
+        backend: "Back-end",
+        databases: "Databases",
+        infra: "Infrastructure",
+        frontend: "Front-end",
+        practices: "Practices",
+      },
+      names: {
+        rest: "REST APIs",
+        network: "Networking (DNS, DHCP, SSH, TLS)",
+        aws: "AWS fundamentals",
+        oop: "OOP",
+        requirements: "Requirements analysis",
+        agile: "Agile methodologies",
       },
     },
     experience: {
@@ -196,6 +186,9 @@ const translations = {
       copy: "Copy",
       copied: "Copied",
       navigate: "Explore",
+      resume: "Resume (PDF)",
+      resumePt: "Portuguese",
+      resumeEn: "English",
       top: "Back to top",
     },
     themeToggle: {
@@ -220,7 +213,7 @@ const translations = {
       desc: "Desenvolvedor Back-End com Java e Spring Boot. Estudante de Engenharia de Software pelo IFCE.",
       ctaLinkedin: "LinkedIn",
       ctaWhatsapp: "WhatsApp",
-      scroll: "ROLAR",
+      ctaResume: "Currículo",
     },
     about: {
       label: "Sobre mim",
@@ -250,31 +243,21 @@ const translations = {
       label: "Tecnologias",
       title: "O que eu",
       titleDim: "uso",
-      items: {
-        java: {
-          title: "Java",
-          desc: "Linguagem orientada a objetos que uso para construir sistemas back-end solidos e escalaveis.",
-        },
-        spring: {
-          title: "Spring Boot",
-          desc: "Framework que uso para entregar APIs REST, seguranca e servicos prontos para producao.",
-        },
-        mysql: {
-          title: "MySQL",
-          desc: "Banco relacional que uso para dados estruturados e cargas transacionais.",
-        },
-        postgres: {
-          title: "PostgreSQL",
-          desc: "Banco SQL avancado que uso quando preciso de confiabilidade e consultas mais ricas.",
-        },
-        docker: {
-          title: "Docker",
-          desc: "Empacoto aplicacoes em containers para rodarem igual no local e em producao.",
-        },
-        nodejs: {
-          title: "Node.js",
-          desc: "Uso Node.js para APIs, ferramentas e serviços em JavaScript ao redor do stack Java.",
-        },
+      groups: {
+        languages: "Linguagens",
+        backend: "Back-end",
+        databases: "Bancos de dados",
+        infra: "Infraestrutura",
+        frontend: "Front-end",
+        practices: "Práticas",
+      },
+      names: {
+        rest: "APIs REST",
+        network: "Redes (DNS, DHCP, SSH, TLS)",
+        aws: "Fundamentos de AWS",
+        oop: "POO",
+        requirements: "Análise de requisitos",
+        agile: "Metodologias ágeis",
       },
     },
     experience: {
@@ -402,6 +385,9 @@ const translations = {
       copy: "Copiar",
       copied: "Copiado",
       navigate: "Navegar",
+      resume: "Currículo em PDF",
+      resumePt: "Português",
+      resumeEn: "Inglês",
       top: "Voltar ao topo",
     },
     themeToggle: {

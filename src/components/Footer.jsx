@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowUp, ArrowUpRight, Check, Copy } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Check, Copy, FileText } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
+import { RESUMES } from "../lib/resumes";
 
 const PHONE = "+55 88 99331-8560";
 const WHATSAPP_URL = "https://wa.me/5588993318560";
@@ -69,14 +70,27 @@ export default function Footer() {
           ))}
         </ul>
 
-        <nav className="footer-nav" aria-label={f.navigate}>
-          <p>{f.navigate}</p>
-          <div>
-            {navLinks.map((id) => (
-              <a key={id} href={`#${id}`}>{t.nav[id]}</a>
-            ))}
+        <div className="footer-aside">
+          <div className="footer-links">
+            <p>{f.resume}</p>
+            <div>
+              <a href={RESUMES.pt} target="_blank" rel="noreferrer">
+                <FileText size={14} aria-hidden="true" /> {f.resumePt}
+              </a>
+              <a href={RESUMES.en} target="_blank" rel="noreferrer">
+                <FileText size={14} aria-hidden="true" /> {f.resumeEn}
+              </a>
+            </div>
           </div>
-        </nav>
+          <nav className="footer-links" aria-label={f.navigate}>
+            <p>{f.navigate}</p>
+            <div>
+              {navLinks.map((id) => (
+                <a key={id} href={`#${id}`}>{t.nav[id]}</a>
+              ))}
+            </div>
+          </nav>
+        </div>
       </div>
 
       <div className="footer-bottom">
