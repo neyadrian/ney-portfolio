@@ -1,15 +1,11 @@
 /* ============================================
-   CINEMATIC FOOTER
+   FOOTER / CONTACT
    ============================================ */
 .site-footer {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  min-height: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 48px 0 28px;
+  padding: 120px 6% 28px;
   background: var(--bg);
   color: var(--text);
 }
@@ -17,162 +13,172 @@
 .footer-aurora {
   position: absolute;
   left: 50%;
-  top: 42%;
-  z-index: 0;
+  top: 200px;
+  z-index: -1;
   width: 70vw;
-  height: 36vh;
+  height: 320px;
   transform: translate(-50%, -50%);
   border-radius: 50%;
   pointer-events: none;
-  background: radial-gradient(
-    circle at 50% 50%,
-    color-mix(in srgb, var(--accent) 16%, transparent) 0%,
-    transparent 70%
-  );
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 18%, transparent), transparent 70%);
   filter: blur(70px);
-  animation: footer-breathe 8s ease-in-out infinite alternate;
 }
 
-.footer-bg-grid {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background-size: 60px 60px;
-  background-image:
-    linear-gradient(to right, color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px),
-    linear-gradient(to bottom, color-mix(in srgb, var(--text) 5%, transparent) 1px, transparent 1px);
-  mask-image: linear-gradient(to bottom, transparent, black 22%, black 78%, transparent);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, black 22%, black 78%, transparent);
-}
-
-.footer-giant {
-  position: absolute;
-  right: -1vw;
-  bottom: 6%;
-  z-index: 0;
-  pointer-events: none;
-  user-select: none;
-  font-size: clamp(5rem, 16vw, 12rem);
-  font-weight: 900;
-  line-height: 0.75;
-  letter-spacing: -0.06em;
-  color: transparent;
-  -webkit-text-stroke: 1px color-mix(in srgb, var(--text) 8%, transparent);
-  background: linear-gradient(180deg, color-mix(in srgb, var(--text) 14%, transparent) 0%, transparent 62%);
-  -webkit-background-clip: text;
-  background-clip: text;
-}
-
-@keyframes footer-breathe {
-  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.55; }
-  100% { transform: translate(-50%, -50%) scale(1.12); opacity: 1; }
+.footer-main,
+.footer-columns,
+.footer-bottom {
+  max-width: 980px;
+  margin: 0 auto;
 }
 
 .footer-main {
-  position: relative;
-  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 12px 6% 16px;
   text-align: center;
 }
 
 .footer-heading {
-  margin: 0 0 22px;
-  font-size: clamp(2rem, 5.5vw, 3.8rem);
-  font-weight: 900;
-  letter-spacing: -0.05em;
-  line-height: 0.95;
-  background: linear-gradient(180deg, #fff 0%, color-mix(in srgb, var(--text) 42%, transparent) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  filter: drop-shadow(0 0 18px color-mix(in srgb, var(--text) 16%, transparent));
-}
-
-.footer-nav-text {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 28px;
-  margin-bottom: 22px;
-}
-
-.footer-nav-text a {
-  font-size: 0.88rem;
+  font-size: clamp(2.3rem, 7.5vw, 5rem);
   font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.footer-sub {
+  max-width: 380px;
+  margin: 20px 0 32px;
   color: var(--muted);
-  transition: color 0.25s;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  text-wrap: balance;
 }
 
-.footer-nav-text a:hover {
-  color: var(--text);
-}
-
-.footer-pills {
+.footer-phone {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
+  align-items: center;
+  gap: 18px;
+  max-width: 100%;
+  padding: 7px 7px 7px 22px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(110deg, #f2f2f4, #4b4e57 35%, #c0c0c0 65%, #2a2c33) border-box;
+  box-shadow: 0 24px 60px -28px var(--accent-glow);
 }
 
-.footer-pill {
+.footer-phone a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: clamp(0.9rem, 4vw, 1.1rem);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.footer-phone button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 22px;
+  gap: 8px;
+  min-width: 108px;
+  padding: 12px 18px;
+  border: 0;
   border-radius: 999px;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  background: var(--accent2);
+  color: var(--bg);
+  font-family: inherit;
+  font-size: 0.85rem;
   font-weight: 600;
-  color: var(--muted);
-  border: 1px solid color-mix(in srgb, var(--text) 10%, transparent);
-  background: linear-gradient(
-    145deg,
-    color-mix(in srgb, var(--text) 6%, transparent),
-    color-mix(in srgb, var(--text) 2%, transparent)
-  );
-  box-shadow:
-    0 10px 30px -14px rgba(0, 0, 0, 0.55),
-    inset 0 1px 1px color-mix(in srgb, var(--text) 12%, transparent);
-  backdrop-filter: blur(16px);
-  transition:
-    color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-    border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-    background 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: transform;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+.footer-phone button:hover { background: #fff; }
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 56px;
+  margin-top: 88px;
 }
 
-.footer-pill:hover {
+.footer-contacts li { border-top: 1px solid var(--border); }
+.footer-contacts li:last-child { border-bottom: 1px solid var(--border); }
+
+.footer-contacts a {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
   color: var(--text);
-  border-color: color-mix(in srgb, var(--text) 22%, transparent);
-  background: linear-gradient(
-    145deg,
-    color-mix(in srgb, var(--text) 10%, transparent),
-    color-mix(in srgb, var(--text) 3%, transparent)
-  );
-  box-shadow:
-    0 18px 36px -12px rgba(0, 0, 0, 0.6),
-    inset 0 1px 1px color-mix(in srgb, var(--text) 18%, transparent);
+  font-size: 0.92rem;
+  transition: padding 0.3s ease;
 }
+.footer-contacts a:hover { padding-left: 10px; }
+.footer-contacts svg { color: var(--muted); }
+.footer-handle { color: var(--muted); }
 
-.footer-copy {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+.footer-aside { display: grid; gap: 28px; align-content: start; }
+
+.footer-links p {
+  margin-bottom: 16px;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+.footer-links div { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text) 5%, transparent);
+  color: var(--text);
+  font-size: 0.82rem;
+  transition: border-color 0.25s;
+}
+.footer-links a:hover { border-color: var(--accent); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 80px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
   color: var(--muted);
-  padding: 16px 24px 0;
+  font-size: 0.8rem;
+}
+.footer-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: inherit;
+  transition: color 0.25s;
+}
+.footer-bottom a:hover { color: var(--text); }
+
+/* The section nav is hidden here by base.css; the fixed navbar covers it */
+@media (max-width: 900px) {
+  .footer-columns { grid-template-columns: 1fr; margin-top: 64px; }
+  .footer-bottom { margin-top: 56px; }
 }
 
 @media (max-width: 600px) {
-  .site-footer { padding-top: 36px; }
-  .footer-giant { font-size: 24vw; right: -4vw; bottom: 10%; }
+  .site-footer { padding-top: 96px; }
+  .footer-phone { gap: 12px; padding-left: 16px; }
+  .footer-phone button { min-width: 96px; padding: 11px 14px; }
+  .footer-contacts a { grid-template-columns: 104px 1fr auto; font-size: 0.86rem; }
+}
+
+@media (max-width: 360px) {
+  .footer-phone { gap: 8px; padding: 5px 5px 5px 12px; }
+  .footer-phone a { gap: 6px; font-size: 0.82rem; }
+  .footer-phone button { min-width: 88px; padding: 10px; font-size: 0.78rem; }
 }

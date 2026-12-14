@@ -2,10 +2,12 @@ import { useEffect, useRef } from "react";
 import { useLanguage } from "../context/LanguageContext";
 import FlowButton from "./FlowButton";
 import HalftoneFlowHero from "./HalftoneFlowHero";
+import RotatingWord from "./RotatingWord";
+import { RESUMES } from "../lib/resumes";
 
 export default function Hero() {
   const textRef = useRef(null);
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   useEffect(() => {
     const el = textRef.current;
@@ -26,14 +28,12 @@ export default function Hero() {
 
       <div className="hero-inner">
         <div className="hero-text" ref={textRef}>
-          <div className="role-badge">
-            <span className="badge-dot" />
-            {t.hero.badge}
-          </div>
-
-          <h1>
-            {t.hero.titleLine}{" "}
-            <span className="highlight">{t.hero.titleHighlight}</span>
+          <h1 aria-label={`${t.hero.greeting} ${t.hero.build} ${t.hero.words.join(" ")}`}>
+            <span className="hero-line" aria-hidden="true">{t.hero.greeting}</span>
+            <span className="hero-line dim" aria-hidden="true">{t.hero.build}</span>
+            <span className="hero-line" aria-hidden="true">
+              <RotatingWord words={t.hero.words} />
+            </span>
           </h1>
 
           <p className="hero-desc">{t.hero.desc}</p>
@@ -48,6 +48,12 @@ export default function Hero() {
             <FlowButton
               text={t.hero.ctaWhatsapp}
               href="https://wa.me/5588993318560"
+              target="_blank"
+              rel="noreferrer"
+            />
+            <FlowButton
+              text={t.hero.ctaResume}
+              href={RESUMES[lang]}
               target="_blank"
               rel="noreferrer"
             />

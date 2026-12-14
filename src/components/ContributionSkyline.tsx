@@ -534,6 +534,7 @@ export default function ContributionSkyline({
     let H3 = 0
     let Hmax = 0
     let lastH = -1
+    let settled = false
     let dpr = 1
     let gutter = 30
     let labelW = 30
@@ -685,9 +686,13 @@ export default function ContributionSkyline({
       const e = easeInOutCubic(t)
       const cam = camera(e, yaw, elev)
       const Hc = lerp(H2, H3, e)
-      if (Math.abs(Hc - lastH) > 0.2) {
-        stage.style.height = Hc.toFixed(1) + "px"
-        lastH = Hc
+      // Reserve the final height until the entrance ends, so growing into 3D
+      // doesn't push the page down while someone is scrolling past.
+      if (t >= 1 || cfg.current.target !== 1) settled = true
+      const stageH = settled ? Hc : H3
+      if (Math.abs(stageH - lastH) > 0.2) {
+        stage.style.height = stageH.toFixed(1) + "px"
+        lastH = stageH
       }
       for (let i = 0; i < n; i++) zs[i] = riseAt(t, wk[i], weeks, dy[i]) * hgt[i]
       const b = extent(cam, e, false)
