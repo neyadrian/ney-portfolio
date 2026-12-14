@@ -6,6 +6,7 @@ import "./styles/base.css";
 import "./styles/header.css";
 import "./styles/hero.css";
 import "./styles/about.css";
+import "./styles/experience.css";
 import "./styles/contributions.css";
 import "./styles/skyline.css";
 import "./styles/skills.css";
