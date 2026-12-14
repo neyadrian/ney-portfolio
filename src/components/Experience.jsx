@@ -40,6 +40,36 @@ function Certificate({ cert }) {
   );
 }
 
+function TimelineItem({ item, currentLabel }) {
+  const Icon = item.type === "work" ? Briefcase : GraduationCap;
+
+  return (
+    <motion.li className="timeline-item" {...reveal}>
+      <span className={`timeline-node ${item.current ? "current" : ""}`} aria-hidden="true">
+        <Icon size={16} strokeWidth={2} />
+      </span>
+      <div className="timeline-card">
+        <div className="timeline-top">
+          <h4>{item.role}</h4>
+          <span className="timeline-date">{item.date}</span>
+        </div>
+        <p className="timeline-org">
+          {item.org}
+          {item.current && <span className="timeline-now">{currentLabel}</span>}
+        </p>
+        {item.desc && <p className="timeline-desc">{item.desc}</p>}
+        {item.tags && (
+          <div className="timeline-tags">
+            {item.tags.map((tag) => (
+              <span key={tag} className="tag">{tag}</span>
+            ))}
+          </div>
+        )}
+      </div>
+    </motion.li>
+  );
+}
+
 export default function Experience() {
   const { t } = useLanguage();
   const [showAll, setShowAll] = useState(false);
@@ -53,36 +83,18 @@ export default function Experience() {
         {e.title} <span className="dim">{e.titleDim}</span>
       </h2>
 
-      <ol className="timeline">
-        {e.items.map((item) => {
-          const Icon = item.type === "work" ? Briefcase : GraduationCap;
-          return (
-            <motion.li key={item.key} className="timeline-item" {...reveal}>
-              <span className={`timeline-node ${item.current ? "current" : ""}`} aria-hidden="true">
-                <Icon size={16} strokeWidth={2} />
-              </span>
-              <div className="timeline-card">
-                <div className="timeline-top">
-                  <h3>{item.role}</h3>
-                  <span className="timeline-date">{item.date}</span>
-                </div>
-                <p className="timeline-org">
-                  {item.org}
-                  {item.current && <span className="timeline-now">{e.current}</span>}
-                </p>
-                {item.desc && <p className="timeline-desc">{item.desc}</p>}
-                {item.tags && (
-                  <div className="timeline-tags">
-                    {item.tags.map((tag) => (
-                      <span key={tag} className="tag">{tag}</span>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </motion.li>
-          );
-        })}
-      </ol>
+      {["work", "study"].map((type) => (
+        <div key={type} className="timeline-group">
+          <h3>{e[type]}</h3>
+          <ol className="timeline">
+            {e.items
+              .filter((item) => item.type === type)
+              .map((item) => (
+                <TimelineItem key={item.key} item={item} currentLabel={e.current} />
+              ))}
+          </ol>
+        </div>
+      ))}
 
       <div className="certs">
         <div className="certs-head">

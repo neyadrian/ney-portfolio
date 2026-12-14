@@ -66,6 +66,8 @@ const translations = {
       title: "Experience",
       titleDim: "and education",
       current: "Current",
+      work: "Professional experience",
+      study: "Education",
       items: [
         {
           key: "acelera",
@@ -194,7 +196,7 @@ const translations = {
       },
     },
     footer: {
-      ready: "Ready to begin?",
+      ready: "Let's build something.",
       sub: "Have an opening, a project or an idea? Send me an email.",
       copy: "Copy",
       copied: "Copied",
@@ -278,6 +280,8 @@ const translations = {
       title: "Experiência",
       titleDim: "e formação",
       current: "Atual",
+      work: "Experiência profissional",
+      study: "Formação acadêmica",
       items: [
         {
           key: "acelera",
@@ -406,7 +410,7 @@ const translations = {
       },
     },
     footer: {
-      ready: "Pronto para começar?",
+      ready: "Vamos construir algo?",
       sub: "Tem uma vaga, um projeto ou uma ideia? Me manda um e-mail.",
       copy: "Copiar",
       copied: "Copiado",
