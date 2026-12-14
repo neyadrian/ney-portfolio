@@ -4,10 +4,8 @@ import react from '@vitejs/plugin-react'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  // Precisa bater com o nome do repositório, porque o GitHub Pages
-  // publica projetos em https://<usuario>.github.io/<repositorio>/
-  // Na Vercel o site fica na raiz do domínio.
-  base: process.env.VERCEL ? '/' : '/ney-portfolio/',
+  // O repositório neyadrian.github.io é publicado na raiz do domínio.
+  base: '/',
   server: {
     allowedHosts: ['.monkeycode-ai.live'],
     proxy: {
