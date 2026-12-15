@@ -12,6 +12,7 @@ const contacts = [
     href: "https://www.linkedin.com/in/ney-adrian-casimiro-oliveira-567b902bb/",
   },
   { label: "GitHub", handle: "@neyadrian", href: "https://github.com/neyadrian" },
+  { label: "WhatsApp", handle: "+55 88 99331-8560", href: "https://wa.me/5588993318560" },
   { label: "Instagram", handle: "@neyadrian_", href: "https://www.instagram.com/neyadrian_/" },
 ];
 
