@@ -11,6 +11,12 @@ const projectMeta = [
     featured: true,
   },
   {
+    key: "sigape",
+    tags: ["React", "Node.js", "Express", "MySQL", "Docker"],
+    link: "https://github.com/1tal0/sigape",
+    featured: true,
+  },
+  {
     key: "consolen2",
     tags: ["Java", "Spring Boot", "Linux", "DNS/DHCP", "OpenSSL"],
     link: "https://github.com/neyadrian/console-n2",

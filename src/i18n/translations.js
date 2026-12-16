@@ -161,6 +161,10 @@ const translations = {
           title: "Commit Card",
           desc: "Turns a GitHub profile into a shareable portfolio and PDF resume. GitHub OAuth login, featured projects, certificates and awards, and one-click resume export — built solo, live in production at commitcard.com.br.",
         },
+        sigape: {
+          title: "SIGAPE",
+          desc: "HR system built for the Acopiara/CE city hall in an IFCE team project. It tracks employee leaves, suspends and restores benefits, and digitizes processes across departments with electronic signatures (SHA-256), PDFs with QR code public validation and a hash-chained audit log. 800+ automated tests and CI on GitHub Actions.",
+        },
         consolen2: {
           title: "Console N2",
           desc: "Web panel that operates the network services of a Debian server: Apache, FTP, e-mail, SSH, DNS and DHCP. Includes an internal certificate authority, on-demand virtual desktops, role-based access and a full audit trail.",
@@ -374,6 +378,10 @@ const translations = {
         commitcard: {
           title: "Commit Card",
           desc: "Transforma o perfil do GitHub em um portfólio compartilhável e currículo em PDF. Login via OAuth do GitHub, projetos em destaque, certificados e prêmios, e exportação de currículo com um clique — construído sozinho, no ar em produção em commitcard.com.br.",
+        },
+        sigape: {
+          title: "SIGAPE",
+          desc: "Sistema de RH feito para a Prefeitura de Acopiara/CE em projeto integrador do IFCE. Controla licenças e afastamentos dos servidores, suspende e reativa vantagens e digitaliza a tramitação de processos entre secretarias, com assinatura eletrônica (SHA-256), PDFs com validação pública por QR code e log de auditoria encadeado. Mais de 800 testes automatizados e CI no GitHub Actions.",
         },
         consolen2: {
           title: "Console N2",
