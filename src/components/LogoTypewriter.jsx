@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
-const PREFIX = "<Ney";
+const PREFIX = "Ney ";
 const ACCENT = "Adrian";
-const SUFFIX = "/>";
+const SUFFIX = "";
 const FULL = `${PREFIX}${ACCENT}${SUFFIX}`;
 const TYPE_MS = 70;
 const LOOP_MS = 60_000;
@@ -27,6 +27,7 @@ export default function LogoTypewriter() {
 
   return (
     <div className="logo typewriter" aria-label={FULL}>
+      <img className="logo-icon" src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" aria-hidden width="26" height="26" />
       {prefix}
       {accent ? <span>{accent}</span> : null}
       {suffix}
