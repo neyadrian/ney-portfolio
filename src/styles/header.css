@@ -52,6 +52,8 @@
   white-space: nowrap;
 }
 .logo span { color: var(--accent); }
+.logo.typewriter { display: inline-flex; align-items: center; white-space: pre; }
+.logo-icon { width: 26px; height: 26px; margin-right: 10px; flex: none; }
 
 .typewriter-caret {
   display: inline-block;
